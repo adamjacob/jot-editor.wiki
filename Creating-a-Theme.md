@@ -1,5 +1,3 @@
-# Creating a Jot Theme
-
 Jot can easily be customized by creating a theme.  At minimum, a Jot theme must include a **main.css** file.  Jot will load this file into the web view apply its CSS to the editors UI.  You may also bundle up additonal assets such as images and font files along with your theme.
 
 ## Component Class Names
